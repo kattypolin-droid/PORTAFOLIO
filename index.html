@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Proyectos - Portafolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #eef2f7, #d9e4f5);
+            color: #333;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            background: linear-gradient(135deg, #1f3c88, #2952a3);
+            color: white;
+            padding: 45px 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        .grid-proyectos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 5px solid #2952a3;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .card h2 {
+            color: #1f3c88;
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            font-size: 15px;
+            color: #666;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .btn-link {
+            display: inline-block;
+            text-align: center;
+            background: #1f3c88;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 14px;
+            transition: background 0.3s;
+        }
+
+        .btn-link:hover {
+            background: #2952a3;
+        }
+
+        /* Estilo especial para destacar el currículum */
+        .card.destacada {
+            border-top-color: #ffd166;
+            background: #f1f5ff;
+        }
+
+        .card.destacada .btn-link {
+            background: #16356d;
+        }
+        
+        .card.destacada .btn-link:hover {
+            background: #2952a3;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 14px;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 28px; }
+            body { padding: 20px 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Índice de Proyectos Web</h1>
+        <p>Desarrollo de Sistemas de Información | Portafolio Académico</p>
+    </header>
+
+    <main class="grid-proyectos">
+
+        <div class="card destacada">
+            <div>
+                <h2>Mi Currículum Vitae</h2>
+                <p>Mi primer portafolio profesional online con información académica, habilidades técnicas, proyectos destacados y datos de contacto.</p>
+            </div>
+            <a href="curriculum.html" class="btn-link">Ver Currículum</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h2>Proyecto 1: Contacto</h2>
+                <p>Formulario clásico y limpio de atención al cliente con campos para Nombre, E-mail y Mensaje.</p>
+            </div>
+            <a href="proyecto1.html" class="btn-link">Ver Formulario</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h2>Proyecto 2: TechConf 2026</h2>
+                <p>Formulario de inscripción para conferencias tecnológicas, organizado de forma semántica con categorías de charlas.</p>
+            </div>
+            <a href="proyecto2.html" class="btn-link">Ver Formulario</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h2>Proyecto 3: Evaluación</h2>
+                <p>Sistema de evaluación de desempeño laboral que incluye barras de rango de calificación y listas de sugerencias integradas.</p>
+            </div>
+            <a href="proyecto3.html" class="btn-link">Ver Formulario</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h2>Proyecto 4: Pacientes</h2>
+                <p>Formulario médico avanzado estructurado por secciones para recolectar datos personales, historial y adjuntar documentación.</p>
+            </div>
+            <a href="proyecto4.html" class="btn-link">Ver Formulario</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h2>Proyecto 5: Reserva Lab</h2>
+                <p>Control de reserva de laboratorios informáticos enfocado en horarios, cantidad de alumnos y selección múltiple de software.</p>
+            </div>
+            <a href="proyecto5.html" class="btn-link">Ver Formulario</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h2>Proyecto 6: Incidencias</h2>
+                <p>Formulario de soporte técnico estructurado para buscar equipos en red, describir fallas y subir reportes con capturas de imagen.</p>
+            </div>
+            <a href="proyecto6.html" class="btn-link">Ver Formulario</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Panel de Control | Todos los derechos reservados.</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
